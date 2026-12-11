@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body {
+  background-color: #0f172a; /* Цвет фона как у приложения */
+  display: flex;
+  justify-content: center;
+}
+
+#root {
+  width: 100%;
+  max-width: 480px; /* Ширина мобильного телефона */
+  min-height: 100vh;
+  background-color: #0f172a;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); /* Тень по краям для красоты на ПК */
+  position: relative;
+  overflow-x: hidden;
+}
